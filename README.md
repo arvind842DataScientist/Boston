@@ -1,7 +1,5 @@
 # Boston Housing Prediction Analysis - Regression
 
-**Complete Video Tutorial:** https://youtu.be/WXXHPiX5LoQ
-
 # Dataset Information
 
 Boston House Prices Dataset was collected in 1978 and has 506 entries with 14 attributes or features for homes from various suburbs in Boston.
@@ -42,3 +40,4 @@ Boston Housing Dataset Attribute Information (in order):
 <li>XGBoost
   
 **Mean Squared Error:** 10.0
+
